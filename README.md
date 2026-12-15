@@ -4,6 +4,10 @@ macOS の設定ファイル一式。シンボリックリンクで管理し、`i
 
 ## Setup
 
+CLI ツール（neovim / git / gh / ghq / fzf / ripgrep / fd / starship）は Nix で入れる。先に
+[keleveni/nix-config](https://github.com/keleveni/nix-config) の手順で Nix と home-manager を適用しておく。
+`Brewfile` に残すのは mise と cask（GUI / フォント）のみ。
+
 ```bash
 # 1. Homebrew（未インストールなら）
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
