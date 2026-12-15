@@ -127,4 +127,6 @@ function M.switch_workspace(win, pane)
   )
 end
 
+M.pane_cwd = pane_cwd
+
 return M

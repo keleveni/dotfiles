@@ -8,5 +8,6 @@ local config = wezterm.config_builder()
 
 require("appearance").apply(config)
 require("keybinds").apply(config)
+require("claude_sidebar").setup()
 
 return config

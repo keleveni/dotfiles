@@ -3,6 +3,7 @@
 local wezterm = require("wezterm")
 local act = wezterm.action
 local workspace = require("workspace")
+local claude_sidebar = require("claude_sidebar")
 
 local M = {}
 
@@ -36,6 +37,8 @@ function M.apply(config)
     { key = "p", mods = "CMD", action = wezterm.action_callback(workspace.select_dir) },
     -- 開いている workspace 一覧から切替
     { key = "s", mods = "CMD", action = wezterm.action_callback(workspace.switch_workspace) },
+    -- Claude Code の session サイドバーを開閉
+    { key = "j", mods = "CMD", action = wezterm.action_callback(claude_sidebar.toggle) },
     -- フォントサイズ
     { key = "=", mods = "CMD", action = act.IncreaseFontSize },
     { key = "-", mods = "CMD", action = act.DecreaseFontSize },
