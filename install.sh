@@ -39,6 +39,7 @@ link "$DOTFILES/.config/wezterm"      "$HOME/.config/wezterm"
 link "$DOTFILES/.config/nvim"         "$HOME/.config/nvim"
 link "$DOTFILES/.config/zsh"          "$HOME/.config/zsh"
 link "$DOTFILES/.config/starship.toml" "$HOME/.config/starship.toml"
+link "$DOTFILES/.config/mise/config.toml" "$HOME/.config/mise/config.toml"
 link "$DOTFILES/.config/claude/statusline-command.sh" "$HOME/.claude/statusline-command.sh"
 link "$DOTFILES/.config/claude/settings.json"         "$HOME/.claude/settings.json"
 

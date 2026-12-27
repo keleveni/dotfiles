@@ -1,0 +1,8 @@
+# グローバル既定。リポジトリごとのバージョンは各リポジトリの mise.toml で固定する。
+[tools]
+go = "latest"
+node = "lts"
+# homelab クラスタをどこからでも操作できるように（KUBECONFIG は .zshrc で設定）。
+# バージョンは homelab-k8s/mise.toml に合わせる。
+kubectl = "1.38.0"
+talosctl = "1.15.0"
